@@ -1,14 +1,13 @@
 # Getting Petrified
-There are two ways to get petrified, the first one is - being unlucky and reaping the benefits of the Petrification Rain a bit too soon, or, getting petrified by a Medusa that survived the fall, either because of you not approximating the range you've thrown the Medusa at or the time until activation, or you've been attacked by someone else, everything is not so bad! Yet, it's not so good either.
+There are two ways to get petrified, the first one is - being unlucky and reaping the benefits of the Petrification Rain a bit too soon, or, getting petrified by a Medusa that survived the fall, either accidentally from your own activation, or from someone else, like your 'friend'!
 
 By default, Players get petrified for 10 minutes, and normal entities are petrified forever, until they are broken out by someone else, that is.
 
 Remember that this, is as much configurable as the Medusa itself is.
 
 # Benefits
-- Invincibility
+- Near-Invincibility
 - Aggressive Mobs don't see you as a threat or of interest while you are a stone statue
-- You can take in any relative weak hit without damage to yourself as a statue
 - Breaking out of petrification, either by sheer power of will(waiting) or with Revival fluid or a well-timed Nitric Acid bottle will restore you to your pristine condition, fully healed and rid of all ill effects
 
 # Drawbacks
